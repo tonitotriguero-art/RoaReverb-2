@@ -6,6 +6,6 @@ FetchContent_Declare(JUCE GIT_REPOSITORY https://github.com/juce-framework/JUCE.
 FetchContent_MakeAvailable(JUCE)
 juce_add_plugin(RoaReverb COMPANY_NAME "Roa Audio Plugins" PLUGIN_MANUFACTURER_CODE Roaa
   PLUGIN_CODE Rrvb FORMATS VST3 PRODUCT_NAME "Roa Reverb")
-target_sources(RoaReverb PRIVATE Source/PluginProcessor.cpp Source/PluginEditor.cpp)
+target_sources(RoaReverb PRIVATE PluginProcessor.cpp PluginEditor.cpp)
 target_compile_definitions(RoaReverb PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
 target_link_libraries(RoaReverb PRIVATE juce::juce_audio_utils juce::juce_dsp PUBLIC juce::juce_recommended_config_flags)
